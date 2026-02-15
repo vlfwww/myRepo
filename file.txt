@@ -1,3 +1,5 @@
 initialization
 
 New feature_1 added
+
+stash text
